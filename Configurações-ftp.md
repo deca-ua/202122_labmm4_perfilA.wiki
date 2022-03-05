@@ -38,7 +38,7 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
     `"host": "labmm.clients.ua.pt",`\
     `"protocol": "ftp",`\
     `"port": 21,`\
-    `"username": "deca_20L4_??",`\
+    `"username": "deca_21L4_??",`\
     `"password": "???????",`\
     `"remotePath": "/deca_21L4_??",`\
     `"uploadOnSave": true`\
