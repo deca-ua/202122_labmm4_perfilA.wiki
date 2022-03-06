@@ -1,5 +1,5 @@
-# Nesta página são apresentados os passos para configurar um projeto no PhpStorm com o repositório de git da UC
-Os passos aqui descritos são específicos para a configuração elaborada para a UC de LabMM4-A e utilizando o PhpStorm. Pretende-se que os alunos possam clonar localmente os ficheiros disponibilizados pelos docentes num repositório GitHub. O repositório é público, mas sem acesso de escrita.
+# Nesta página são apresentados os passos para configurar um projeto no PhpStorm ou no Visual Studio Code com o repositório de git da UC
+Os passos aqui descritos são específicos para a configuração elaborada para a UC de LabMM4-A. Pretende-se que os alunos possam clonar localmente os ficheiros disponibilizados pelos docentes num repositório GitHub. O repositório é público, mas sem acesso de escrita.
 
 ## Configuração Git
 Para utilizar o GitHub vai ser necessário garantir que tem o Git instalado no seu computador. Para já, os alunos que estiverem a utilizar os computadores dos laboratórios do DeCA não poderão proceder deste modo e devem falar com o docente da UC.
