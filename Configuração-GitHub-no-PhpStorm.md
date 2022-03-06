@@ -33,11 +33,18 @@ Partindo da janela "Welcome to PhpStorm":
 ## Instruções para configuração Git com Visual Studio Code
 1. Abra o VS Code. Depois, no ecrã de Boas Vindas, na secção start, clique em "clone repository".
 2. Na barra de topo aparecerá uma caixa de texto para colocar o repositório.
-3. Selecione "Clone from GitHub".
-4. Poderá também aceder a esta opção na barra lateral esquerda do VS Code, no terceiro botão, denominado "Source Control".
-5. Deverá aparecer um ecrã de autorização para acesso ao GitHub. Clique em "autorizar".
-6. De seguida abra o URL e copie o token de autorização.
-7. Agora no VS Code, na barra de repositórios no topo, coloque o repositório do GitHub (https://github.com/deca-ua/202122_labmm4_perfilA) e clique no enter.
-8. Selecione a pasta local onde pretende clonar o repositório. 
-9. Clique em abrir. 
-10. Se o processo correr bem deverá ver as pastas do repositório. 
+3. Selecione "Clone Git Repository...".
+4. Deverá aparecer um ecrã de autorização para acesso ao GitHub e deve seguir as respetivas instruções.
+6. Agora no VS Code, na barra de repositórios no topo, coloque o repositório do GitHub (https://github.com/deca-ua/202122_labmm4_perfilA) e clique no "enter" ou em "Clone from URL".
+7. Selecione a pasta local onde pretende clonar o repositório. 
+8. Clique em abrir. 
+9. Se o processo correr bem deverá ver as pastas do repositório. 
+
+## Verificação de ficheiros
+* Na pasta do projeto no PhPStorm deve ter uma estrutura de duas pastas: "originais" e "trabalho"
+* Na pasta "originais" vai encontrar os ficheiros fornecidos pelos docentes e não deve alterar esses ficheiros nem trabalhar diretamente sobre eles
+* Na pasta "trabalho" vai encontrar uma pasta "web" que deve conter todos os ficheiros onde vai trabalhar e irá enviar para o servidor Web da UC
+
+## Se está na primeira aula prática da UC
+* Abra o pdf que se encontra na pasta "originais/p_01_git_ftp"
+* Siga as instruções do primeiro exercício prático da UC e bom trabalho!
